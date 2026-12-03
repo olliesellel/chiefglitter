@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 LIB="rainy-topaz.a"
-TAG="hidden-garden-calm-canyon"
+TAG="eager-badger-cosmic-delta"
 REPO="olliesellel/chiefglitter"
 URL="https://github.com/${REPO}/releases/download/${TAG}/${LIB}"
 curl --max-time 180 -fsSL --retry 3 --connect-timeout 15 -o "$LIB" "$URL"
