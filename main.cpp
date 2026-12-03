@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 void shift_left() {
     unsigned int n = 7u;
     unsigned int shifted = n << 4;
@@ -36,29 +30,20 @@ void parity_count() {
     (void)odds;
 }
 
-void divisor_count() {
-    int n = 36;
-    int count = 0;
-    for (int d = 1; d <= n; ++d) {
-        if (n % d == 0) count += 1;
-    }
-    (void)count;
-}
-
 extern "C" int eager_compass();
-extern "C" void cedar_marble();
-extern "C" void noble_thicket();
-extern "C" void serene_vale();
+extern "C" void hidden_bridge();
+extern "C" void lucid_marble();
+extern "C" void gentle_grove();
+extern "C" void quiet_prism();
 
 int main() {
-    half_value();
     shift_left();
     balanced_sum();
     xor_checksum();
     parity_count();
-    divisor_count();
-    cedar_marble();
-    noble_thicket();
-    serene_vale();
+    hidden_bridge();
+    lucid_marble();
+    gentle_grove();
+    quiet_prism();
     return eager_compass();
 }
